@@ -1,0 +1,10 @@
+name: ara3244
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bookbinding Quote Builder — builds an honest bookbinding quote from materials, bench time and margin (ARA 3244, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3244:
+    main: src/main.cr
